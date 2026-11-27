@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "family": "continue-native-gles",
+      "version": "0.1.0",
+      "bridgeVersion": 1,
+      "gameFormatVersion": 1,
+      "runtimeVersion": 1,
+      "profiles": [
+        "static-scenes-v1"
+      ],
+      "minimumAndroidApi": 21,
+      "openGlEs": "3.0",
+      "architectures": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "url": "https://github.com/damikelmes/continue-runtime-android/releases/download/v0.1.0/continue-runtime-android-0.1.0.aar",
+      "sha256": "d99751006d77be0cc1b32cbbe801f4da39c0eaa19b1915b59d9fab8393013922",
+      "bytes": 2628942,
+      "sourceCommit": "1f3c685ea81fa682f5a7e73037d0af16bb631714",
+      "sourceBuildUrl": "https://github.com/damikelmes/continue-native/actions/runs/40845330669",
+      "sourceSha256": "328450c203e907939a01b9c8f7a6e9ec58b903a7c6f6a1289059069f08727fec",
+      "noticesSha256": "b13e0733456204a5a06f5d48cf5e71e867019dffa5b198c6a03e5f32132890f7"
+    },
+    {
+      "family": "continue-native-gles",
+      "version": "0.2.0",
+      "bridgeVersion": 1,
+      "gameFormatVersion": 1,
+      "runtimeVersion": 1,
+      "profiles": [
+        "static-scenes-v1",
+        "continue-game-2026-11",
+        "tilemap-v1",
+        "saving-v1"
+      ],
+      "minimumAndroidApi": 21,
+      "openGlEs": "3.0",
+      "architectures": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "url": "https://github.com/damikelmes/continue-runtime-android/releases/download/v0.2.0/continue-runtime-android-0.2.0.aar",
+      "sha256": "5ddefd3f0106ac81eba0dbaaf26c4a7912bdccc88dc395506386909cd8df9088",
+      "bytes": 3121797,
+      "sourceSha256": "72931df0672060357185487f2ede56ce6ab0fdac8924739a73e242027cecbed6",
+      "noticesSha256": "b13e0733456204a5a06f5d48cf5e71e867019dffa5b198c6a03e5f32132890f7",
+      "sourceCommit": "2843aa35941ed3d097d11eeb683fa7687d049310",
+      "sourceBuildUrl": "https://github.com/damikelmes/continue-native/actions/runs/46072211090"
+    }
+  ]
+}
