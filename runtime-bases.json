@@ -49,6 +49,34 @@
       "noticesSha256": "b13e0733456204a5a06f5d48cf5e71e867019dffa5b198c6a03e5f32132890f7",
       "sourceCommit": "2843aa35941ed3d097d11eeb683fa7687d049310",
       "sourceBuildUrl": "https://github.com/damikelmes/continue-native/actions/runs/46072211090"
+    },
+    {
+      "family": "continue-native-gles",
+      "version": "0.2.1",
+      "bridgeVersion": 1,
+      "gameFormatVersion": 1,
+      "runtimeVersion": 1,
+      "profiles": [
+        "static-scenes-v1",
+        "continue-game-2026-11",
+        "tilemap-v1",
+        "saving-v1",
+        "frame-pacing-v1",
+        "layer-camera-zoom-v1"
+      ],
+      "minimumAndroidApi": 21,
+      "openGlEs": "3.0",
+      "architectures": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "url": "https://github.com/damikelmes/continue-runtime-android/releases/download/v0.2.1/continue-runtime-android-0.2.1.aar",
+      "sha256": "45d1af7497e74251f8f07a0e73e7a83269535c501af28183f1ee3533bb0ee690",
+      "bytes": 3151293,
+      "sourceSha256": "4bcedf85f3681b36fbb3d70866b21c76546e8cbdb0b09fbbb1a5393a36fbff54",
+      "noticesSha256": "b13e0733456204a5a06f5d48cf5e71e867019dffa5b198c6a03e5f32132890f7",
+      "sourceCommit": "5e321b27a93d44e5f137ff03945c7b7f7192fbb3",
+      "sourceBuildUrl": "https://github.com/damikelmes/continue-native/actions/runs/46589071596"
     }
   ]
 }
